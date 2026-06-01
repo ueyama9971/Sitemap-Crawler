@@ -1,0 +1,6 @@
+{
+  "name": "Sitemap Crawler",
+  "description": "指定されたドメイン内を巡回（クロール）し、URL構造・ステータス・タイトルを抽出するビジュアルクローラー。ローカル用Pythonスクリプト自動生成＆解説が付属しています。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
